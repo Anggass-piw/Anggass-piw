@@ -6,7 +6,7 @@ Scientific computing · Data analysis · Machine learning
 I build projects that turn mathematical models into working code, from finite element and fluid solvers to portfolio risk simulation.
 
 - 🌱 Currently learning: Deep Learning and NLP
-- 📫 Contact: erlanggafedityahartanto@gmail.com
+- 📫 Contact: erlanggarangga564@gmail.com
 
 ## 🧮 Scientific Computing & Math
 
