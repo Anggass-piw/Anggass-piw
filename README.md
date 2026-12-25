@@ -1,12 +1,12 @@
-# Erlangga Feditya Hartanto
+# Hi 👋, I’m Erlangga Feditya Hartanto
 
-**Mathematics undergraduate at Institut Teknologi Sepuluh Nopember (ITS)**
-Scientific computing · Data analysis · Machine learning
-
-I build projects that turn mathematical models into working code, from finite element and fluid solvers to portfolio risk simulation.
+**Mathematics student at Institut Teknologi Sepuluh Nopember (ITS), Surabaya.**
+I like turning math into working code: numerical simulation, data, and machine learning.
 
 - 🌱 Currently learning: Deep Learning and NLP
-- 📫 Contact: erlanggarangga564@gmail.com
+- 💬 Ask me about: Java, Python, Data Analysis, Machine Learning
+- 📫 Reach me: erlanggafedityahartanto@gmail.com
+- ⚡ Fun fact: chronic FOMO, loves learning new things, and a wibu
 
 ## 🧮 Scientific Computing & Math
 
@@ -35,7 +35,8 @@ I build projects that turn mathematical models into working code, from finite el
 
 ## 📊 GitHub Stats
 
-![Stats](./profile/stats.svg)
-![Top Languages](./profile/top-langs.svg)
+<!-- Tempel baris GitHub Stats dari README lama di sini -->
 
-![Snake animation](https://raw.githubusercontent.com/Anggass-piw/Anggass-piw/output/github-contribution-grid-snake.svg)
+## 🐍 Contribution Snake
+
+<!-- Tempel baris snake animation dari README lama di sini -->
