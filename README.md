@@ -67,21 +67,21 @@ I build projects that turn mathematical models into working software — spannin
 
 ## 🛠️ Tech Stack
 
-[https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white]
-[https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white]
-[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black]
-[https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white]
-[https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white]
-[https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white]
-[https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white]
-[https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB]
-[https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white]
-[https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white]
-[https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white]
+![](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![](https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
+![](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
 ## 📊 GitHub Stats
 
-[./profile/stats.svg]
-[./profile/top-langs.svg]
+![](./profile/stats.svg)
+![](./profile/top-langs.svg)
 
-[https://raw.githubusercontent.com/Anggass-piw/Anggass-piw/output/github-contribution-grid-snake.svg]
+![](https://raw.githubusercontent.com/Anggass-piw/Anggass-piw/output/github-contribution-grid-snake.svg)
